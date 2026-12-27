@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "9bf05e95524f4809cc84f3dcb643d0802c4dfe0b57264e5b4def40ac5b643891",
-      "source": {
-        "revision": "983a9f119c99102c90a757d6f6a40b00d9ca6e2b",
-        "path": "README.md",
-        "sha256": "83ffd703ca71124083525dd6fa9c0955a8e68ee8514aeab0274f11175f8a6dad",
-        "authors": [
-          "Zhining Yang"
-        ],
-        "locator": "Zhining Yang, OEIS A393931, revision eighteen, lines five and six, third entry, fifty-two points in the first comment.",
-        "prior_credit": "Zhining Yang gives this minimum in the first comment of OEIS A393931, following the entry for forty-five points."
-      },
       "reading": {
         "en": {
           "statement": "The least positive coefficient giving exactly $52$ points exists and is $a(52)=120409$.",
@@ -35,7 +23,43 @@
           "title": "恰有五十二个整点时的最小系数",
           "value": "核验五十二个点的精确计数，并排除所有具有相同点数的更小正系数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The count is exact. Include zero ordinates and negative abscissas. Only strictly smaller positive coefficients are excluded. No coordinate cutoff is used.",
+        "correspondence": {
+          "conclusion": "The minimum at count fifty-two is 120409.",
+          "correspondence": "The first parameter of the minimum relation is the number of points and the second is the positive coefficient. The finite set must coincide with the full solution set. Its cardinality fixes the count. All smaller positive coefficients must fail this same equality.",
+          "definitions": "The coefficient is a positive natural number. The abscissa is any integer. The ordinate is an integer at least zero. An exact point count means a finite set of distinct pairs of the stated cardinality containing every solution and no other pair.",
+          "hypotheses": "For a positive integer $k$, let\n$$P_k=\\{(x,y)\\in\\mathbb Z^2:y\\ge0,\\ y^2=x^3-kx+1\\}.$$\nCount distinct ordered pairs, including points with $y=0$. For an integer $n\\ge1$, write $a(n)$ for the least positive $k$ with exactly $n$ points in $P_k$, when such a $k$ exists.",
+          "reviewer": "site-review-QcPz9B3tIADIWmZJws9vPxP-WXjgkOdNpKjTBKRj5xE",
+          "scope": "The count is exact. Include zero ordinates and negative abscissas. Only strictly smaller positive coefficients are excluded. No coordinate cutoff is used.",
+          "source_statement": "The least positive coefficient giving exactly $52$ points exists and is $a(52)=120409$."
+        },
+        "dependencies": "Integers, natural numbers, powers, primality, products, finite sets, cardinality, list indexing and order.",
+        "domains": "The coefficient is a positive natural number. The abscissa is any integer. The ordinate is an integer at least zero. An exact point count means a finite set of distinct pairs of the stated cardinality containing every solution and no other pair.",
+        "evidence": {
+          "audit_sha256": "4c62dbf4891cf4a3cae4f7c62e8a6ad90565af3151718efa3ac7d0dd8fae4ba2",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7071200f96b093d9dd25c679fcff24bb5bd22eddf38534f24843f30d14e4c761"
+        },
+        "nonvacuity": "The coefficient is a specified positive integer. The pair with coordinates zero and one belongs to its point set. The target requires the stated cardinality without assuming it.",
+        "preparer": "site-publication-983a9f119c99102c90a757d6f6a40b00d9ca6e2b",
+        "reviewer": "site-review-QcPz9B3tIADIWmZJws9vPxP-WXjgkOdNpKjTBKRj5xE",
+        "source_sha256": "83ffd703ca71124083525dd6fa9c0955a8e68ee8514aeab0274f11175f8a6dad",
+        "target_digest": "9bf05e95524f4809cc84f3dcb643d0802c4dfe0b57264e5b4def40ac5b643891"
+      },
+      "source": {
+        "authors": [
+          "Zhining Yang"
+        ],
+        "locator": "Zhining Yang, OEIS A393931, revision eighteen, lines five and six, third entry, fifty-two points in the first comment.",
+        "path": "README.md",
+        "prior_credit": "Zhining Yang gives this minimum in the first comment of OEIS A393931, following the entry for forty-five points.",
+        "revision": "983a9f119c99102c90a757d6f6a40b00d9ca6e2b",
+        "sha256": "83ffd703ca71124083525dd6fa9c0955a8e68ee8514aeab0274f11175f8a6dad"
+      },
+      "state": "ready",
+      "target_digest": "9bf05e95524f4809cc84f3dcb643d0802c4dfe0b57264e5b4def40ac5b643891"
     }
   }
 }
