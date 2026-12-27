@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-030328-470D-YangCubicFiftyTwoPoints",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "9bf05e95524f4809cc84f3dcb643d0802c4dfe0b57264e5b4def40ac5b643891",
+      "source": {
+        "revision": "983a9f119c99102c90a757d6f6a40b00d9ca6e2b",
+        "path": "README.md",
+        "sha256": "83ffd703ca71124083525dd6fa9c0955a8e68ee8514aeab0274f11175f8a6dad",
+        "authors": [
+          "Zhining Yang"
+        ],
+        "locator": "Zhining Yang, OEIS A393931, revision eighteen, lines five and six, third entry, fifty-two points in the first comment.",
+        "prior_credit": "Zhining Yang gives this minimum in the first comment of OEIS A393931, following the entry for forty-five points."
+      },
+      "reading": {
+        "en": {
+          "statement": "The least positive coefficient giving exactly $52$ points exists and is $a(52)=120409$.",
+          "title": "The least coefficient giving fifty-two integral points",
+          "value": "Verify the count of fifty-two and rule out every smaller positive coefficient with the same count."
+        },
+        "zh": {
+          "statement": "使 $P_k$ 恰有 $52$ 个点的最小正系数存在，且 $a(52)=120409$。",
+          "title": "恰有五十二个整点时的最小系数",
+          "value": "核验五十二个点的精确计数，并排除所有具有相同点数的更小正系数。"
+        }
+      }
+    }
+  }
 }
